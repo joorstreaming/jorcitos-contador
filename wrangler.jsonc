@@ -1,0 +1,21 @@
+
+{
+  "$schema": "https://developers.cloudflare.com/workers/wrangler/config-schema.json",
+  "name": "jorcitos-contador",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-30",
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "WATCH_COUNTER",
+        "class_name": "WatchCounter"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["WatchCounter"]
+    }
+  ]
+}
